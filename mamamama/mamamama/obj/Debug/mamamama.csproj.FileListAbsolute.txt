@@ -1,0 +1,30 @@
+G:\1281\mamamama\mamamama\obj\Debug\mamamama.csproj.AssemblyReference.cache
+G:\1281\mamamama\mamamama\obj\Debug\MainWindow.g.cs
+G:\1281\mamamama\mamamama\obj\Debug\App.g.cs
+G:\1281\mamamama\mamamama\obj\Debug\mamamama_MarkupCompile.cache
+G:\1281\mamamama\mamamama\obj\Debug\mamamama_MarkupCompile.lref
+G:\1281\mamamama\mamamama\bin\Debug\mamamama.exe.config
+G:\1281\mamamama\mamamama\bin\Debug\mamamama.exe
+G:\1281\mamamama\mamamama\bin\Debug\mamamama.pdb
+G:\1281\mamamama\mamamama\obj\Debug\MainWindow.baml
+G:\1281\mamamama\mamamama\obj\Debug\mamamama.g.resources
+G:\1281\mamamama\mamamama\obj\Debug\mamamama.csproj.CoreCompileInputs.cache
+G:\1281\mamamama\mamamama\obj\Debug\mamamama.exe
+G:\1281\mamamama\mamamama\obj\Debug\mamamama.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\bin\Debug\mamamama.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\bin\Debug\mamamama.exe
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\bin\Debug\mamamama.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\mamamama.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\MainWindow.g.cs
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\App.g.cs
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\mamamama_MarkupCompile.cache
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\mamamama_MarkupCompile.lref
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\MainWindow.baml
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\mamamama.g.resources
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\mamamama.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\mamamama.exe
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\mamamama.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\Window1.g.cs
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\Window1.baml
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\Window2.g.cs
+C:\Users\Nout\OneDrive\Рабочий стол\романов и филимонов\mamamama\mamamama\obj\Debug\Window2.baml

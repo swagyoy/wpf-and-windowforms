@@ -1,0 +1,11 @@
+﻿string u = "(";
+string o = ")";
+string m = "*";
+string n = "'";
+string v = " ";
+string w = "|";
+string q = ":";
+string x = "=";
+Console.WriteLine("{2}{0}{1}{0}{1} ", u, w, n);
+Console.WriteLine("{0}{1}{2}{3}{4}{3}{5}", u, v, x, n, q, o);
+Console.WriteLine("{0}{1}{1}{0}{2}{3}{0}{2}{3}", u, v, n, o);

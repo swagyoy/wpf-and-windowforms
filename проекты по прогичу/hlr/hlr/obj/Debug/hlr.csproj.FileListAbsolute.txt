@@ -1,0 +1,24 @@
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\bin\Debug\hlr.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\bin\Debug\hlr.exe
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\bin\Debug\hlr.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\obj\Debug\hlr.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\obj\Debug\hlr.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\obj\Debug\hlr.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\obj\Debug\hlr.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\obj\Debug\hlr.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\obj\Debug\hlr.exe
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\hlr\hlr\obj\Debug\hlr.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\bin\Debug\hlr.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\bin\Debug\hlr.exe
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\bin\Debug\hlr.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.exe
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.Form2.resources
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.Form3.resources
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.Form4.resources
+C:\Users\Nout\OneDrive\Рабочий стол\hlr\hlr\obj\Debug\hlr.msgboxx.resources

@@ -1,0 +1,30 @@
+C:\Users\Nout\source\repos\рулетка\рулетка\bin\Debug\рулетка.exe.config
+C:\Users\Nout\source\repos\рулетка\рулетка\bin\Debug\рулетка.exe
+C:\Users\Nout\source\repos\рулетка\рулетка\bin\Debug\рулетка.pdb
+C:\Users\Nout\source\repos\рулетка\рулетка\obj\Debug\рулетка.csproj.AssemblyReference.cache
+C:\Users\Nout\source\repos\рулетка\рулетка\obj\Debug\рулетка.Form1.resources
+C:\Users\Nout\source\repos\рулетка\рулетка\obj\Debug\рулетка.Properties.Resources.resources
+C:\Users\Nout\source\repos\рулетка\рулетка\obj\Debug\рулетка.csproj.GenerateResource.cache
+C:\Users\Nout\source\repos\рулетка\рулетка\obj\Debug\рулетка.csproj.CoreCompileInputs.cache
+C:\Users\Nout\source\repos\рулетка\рулетка\obj\Debug\рулетка.exe
+C:\Users\Nout\source\repos\рулетка\рулетка\obj\Debug\рулетка.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\bin\Debug\рулетка.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\bin\Debug\рулетка.exe
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\bin\Debug\рулетка.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\obj\Debug\рулетка.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\obj\Debug\рулетка.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\obj\Debug\рулетка.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\obj\Debug\рулетка.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\obj\Debug\рулетка.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\obj\Debug\рулетка.exe
+C:\Users\Nout\OneDrive\Рабочий стол\рулетка\рулетка\obj\Debug\рулетка.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\bin\Debug\рулетка.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\bin\Debug\рулетка.exe
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\bin\Debug\рулетка.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\obj\Debug\рулетка.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\obj\Debug\рулетка.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\obj\Debug\рулетка.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\obj\Debug\рулетка.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\obj\Debug\рулетка.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\obj\Debug\рулетка.exe
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\рулетка\рулетка\obj\Debug\рулетка.pdb

@@ -1,0 +1,10 @@
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\bin\Debug\wer.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\bin\Debug\wer.exe
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\bin\Debug\wer.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\obj\Debug\wer.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\obj\Debug\wer.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\obj\Debug\wer.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\obj\Debug\wer.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\obj\Debug\wer.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\obj\Debug\wer.exe
+C:\Users\Nout\OneDrive\Рабочий стол\wer\wer\obj\Debug\wer.pdb

@@ -1,0 +1,384 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{78039686-4E8A-4793-AE95-D037CECBB00C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>hlr</RootNamespace>
+    <AssemblyName>hlr</AssemblyName>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <Deterministic>true</Deterministic>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form2.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form2.Designer.cs">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form3.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form3.Designer.cs">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Form4.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Form4.Designer.cs">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </Compile>
+    <Compile Include="msgboxx.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="msgboxx.Designer.cs">
+      <DependentUpon>msgboxx.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Form1.resx">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form2.resx">
+      <DependentUpon>Form2.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form3.resx">
+      <DependentUpon>Form3.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Form4.resx">
+      <DependentUpon>Form4.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="msgboxx.resx">
+      <DependentUpon>msgboxx.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\firstlvl.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\secondlvl.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third_1.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third_2.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third_3.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third_4.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third_5.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third_6.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thirdlvl.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_11.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_31.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_41.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_51.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\first_61.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\se.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_25.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_24.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_23.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_22.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_21.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_26.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third1_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third1_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third1_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third1_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third1_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third1_6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\snapedit_1711210216556.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\vst.jpg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\qew.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second_261.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\snapedit_1711297985465.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\naiden1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\naiden2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\naiden3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\naiden4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\naiden5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\naiden6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\seclvl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\find1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\find2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\find3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\find4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\find5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\find6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second22_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second22_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\second22_5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\secfind1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\secfind2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\secfind3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\secfind4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\secfind5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\secfind6.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thlvl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hardllvl.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\hardlvl.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\normallvl.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\easyl.jpeg" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third2_1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third2_2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third2_3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\third11_4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thifind1.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thifind2.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thifind3.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thifind4.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thifind5.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\thifind6.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+</Project>

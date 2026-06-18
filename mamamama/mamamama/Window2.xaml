@@ -1,0 +1,47 @@
+﻿<Window x:Class="mamamama.Window2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:mamamama"
+        mc:Ignorable="d"
+        Title="treasure" Height="500" Width="600" WindowStartupLocation="CenterScreen" Icon="/chest1-2.jpg" ResizeMode="NoResize" Background="#FFA7A7A7">
+
+    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+        <Grid>
+
+            <Grid.RowDefinitions>
+                <RowDefinition Height="500"/>
+                <RowDefinition Height="500"/>
+                <RowDefinition Height="500"/>
+                <RowDefinition Height="500"/>
+                <RowDefinition Height="500"/>
+                <RowDefinition Height="500"/>
+                <RowDefinition Height="500"/>
+            </Grid.RowDefinitions>
+
+            <Grid Grid.Row="0">
+
+                <Image Source="/van1.jpg" Height="500" Margin="-53,3,53,10"/>
+            </Grid>
+            <Grid Grid.Row="1">
+                <Image Source="/van2.jpg" Height="500" Margin="-53,3,53,10"/>
+            </Grid>
+            <Grid Grid.Row="2">
+                <Image Source="/van3.jpg" Height="500" Margin="-53,3,53,10"/>
+            </Grid>
+            <Grid Grid.Row="3">
+                <Image Source="/van4.jpg" Height="500" Margin="-53,3,53,10"/>
+            </Grid>
+            <Grid Grid.Row="4">
+                <Image Source="/van5.jpg" Height="500" Margin="-53,3,53,10"/>
+            </Grid>
+            <Grid Grid.Row="5">
+                <Image Source="/van6.jpg" Height="500" Margin="-53,3,53,10"/>
+            </Grid>
+            <Grid Grid.Row="6">
+                <Image Source="/van7.jpg" Height="500" Margin="-53,3,53,10"/>
+            </Grid>
+        </Grid>
+    </ScrollViewer>
+</Window>

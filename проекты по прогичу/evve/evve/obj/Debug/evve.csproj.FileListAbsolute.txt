@@ -1,0 +1,20 @@
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\bin\Debug\evve.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\bin\Debug\evve.exe
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\bin\Debug\evve.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\obj\Debug\evve.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\obj\Debug\evve.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\obj\Debug\evve.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\obj\Debug\evve.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\obj\Debug\evve.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\obj\Debug\evve.exe
+C:\Users\Nout\OneDrive\Рабочий стол\проекты по прогичу\evve\evve\obj\Debug\evve.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\bin\Debug\evve.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\bin\Debug\evve.exe
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\bin\Debug\evve.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\obj\Debug\evve.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\obj\Debug\evve.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\obj\Debug\evve.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\obj\Debug\evve.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\obj\Debug\evve.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\obj\Debug\evve.exe
+C:\Users\Nout\OneDrive\Рабочий стол\evve\evve\obj\Debug\evve.pdb

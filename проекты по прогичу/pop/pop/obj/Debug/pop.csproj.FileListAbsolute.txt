@@ -1,0 +1,13 @@
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\bin\Debug\pop.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\bin\Debug\pop.exe
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\bin\Debug\pop.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\obj\Debug\pop.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\obj\Debug\pop.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\obj\Debug\pop.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\obj\Debug\pop.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\obj\Debug\pop.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\obj\Debug\pop.exe
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\obj\Debug\pop.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\bin\Debug\System.CodeDom.dll
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\bin\Debug\System.CodeDom.xml
+C:\Users\Nout\OneDrive\Рабочий стол\pop\pop\obj\Debug\pop.csproj.CopyComplete

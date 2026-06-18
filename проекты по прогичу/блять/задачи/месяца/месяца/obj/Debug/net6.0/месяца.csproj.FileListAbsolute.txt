@@ -1,0 +1,14 @@
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\месяца.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\месяца.AssemblyInfoInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\месяца.AssemblyInfo.cs
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\месяца.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\bin\Debug\net6.0\месяца.exe
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\bin\Debug\net6.0\месяца.deps.json
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\bin\Debug\net6.0\месяца.runtimeconfig.json
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\bin\Debug\net6.0\месяца.dll
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\bin\Debug\net6.0\месяца.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\месяца.dll
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\refint\месяца.dll
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\месяца.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\месяца.genruntimeconfig.cache
+C:\Users\Nout\OneDrive\Рабочий стол\блять\задачи\месяца\месяца\obj\Debug\net6.0\ref\месяца.dll

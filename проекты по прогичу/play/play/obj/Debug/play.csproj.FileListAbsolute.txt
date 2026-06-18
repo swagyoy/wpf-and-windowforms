@@ -1,0 +1,26 @@
+C:\Users\user\Desktop\казик\play\bin\Debug\play.exe.config
+C:\Users\user\Desktop\казик\play\bin\Debug\play.exe
+C:\Users\user\Desktop\казик\play\bin\Debug\play.pdb
+C:\Users\user\Desktop\казик\play\obj\Debug\play.csproj.AssemblyReference.cache
+C:\Users\user\Desktop\казик\play\obj\Debug\play.Form1.resources
+C:\Users\user\Desktop\казик\play\obj\Debug\play.Form2.resources
+C:\Users\user\Desktop\казик\play\obj\Debug\play.Properties.Resources.resources
+C:\Users\user\Desktop\казик\play\obj\Debug\play.csproj.GenerateResource.cache
+C:\Users\user\Desktop\казик\play\obj\Debug\play.csproj.CoreCompileInputs.cache
+C:\Users\user\Desktop\казик\play\obj\Debug\play.exe
+C:\Users\user\Desktop\казик\play\obj\Debug\play.pdb
+C:\Users\user\Desktop\казик\play\obj\Debug\play.Form3.resources
+C:\Users\user\Desktop\казик\play\obj\Debug\play.Form4.resources
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.Form2.resources
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.Form3.resources
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.Form4.resources
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.exe
+C:\Users\Nout\OneDrive\Рабочий стол\play\obj\Debug\play.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\play\bin\Debug\play.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\play\bin\Debug\play.exe
+C:\Users\Nout\OneDrive\Рабочий стол\play\bin\Debug\play.pdb

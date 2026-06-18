@@ -1,0 +1,55 @@
+﻿<Window x:Class="mamamama.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:mamamama"
+        mc:Ignorable="d"
+        Title="natlan" Height="700" Width="700" WindowStartupLocation="CenterScreen" Icon="/fire.png" Cursor="">
+    <Window.Background>
+        <LinearGradientBrush EndPoint="0.5,1" StartPoint="0.5,0">
+            <GradientStop Color="#FFADA23D" Offset="0.04"/>
+            <GradientStop Color="#FF277488" Offset="1"/>
+        </LinearGradientBrush>
+    </Window.Background>
+    <ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Auto">
+        <Grid ShowGridLines="False" Margin="15 15" >
+            <Grid.Background>
+                <ImageBrush Stretch="Fill" ImageSource="/natlan.jpg" TileMode="Tile"/>
+            </Grid.Background>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="30.07"/>
+                <ColumnDefinition Width="469.93"/>
+                <ColumnDefinition Width="500"/>
+                <ColumnDefinition Width="500"/>
+            </Grid.ColumnDefinitions>
+            <Grid.RowDefinitions>
+                <RowDefinition Height="500"/>
+                <RowDefinition Height="500"/>
+                <RowDefinition Height="500"/>
+            </Grid.RowDefinitions>
+            <Grid Grid.Column="0" Grid.Row="0" Grid.ColumnSpan="2" >
+                <TextBlock x:Name ="dialk" TextWrapping="Wrap" Text="Кинич Малипо. Не думаю, что мы встречались. Если нужны мои услуги, пожалуйста, расскажи о задании и сколько ты готов заплатить." Background="#FF4B7348" Height="69" Width="192" Margin="23,70,85,161" FontFamily="Bookman Old Style" Foreground="White"/>
+                <Image x:Name ="kin" Cursor="Hand" Source="/kinich.jpg" Height="50" Margin="150, -100, 50, 100" Width="208" MouseDown="ImageM"/>
+            </Grid>
+
+            <Grid Grid.Column="1" Grid.Row="1" Grid.ColumnSpan="2" >
+                 <Image x:Name ="chest" Cursor="Hand" Source="/chest.jpg" Height="50" Margin="290, 150, 50, 100" Width="208" MouseDown="Tresh"/>
+            </Grid>
+
+            <Grid Grid.Column="2" Grid.Row="2" Grid.ColumnSpan="2" >
+                <Image x:Name ="twoche" Cursor="Hand" Source="/chest1-2.jpg" Height="50" Margin="470, 40, 50, 100" Width="208" MouseDown="Trechure"/>
+            </Grid>
+
+            <Grid Grid.Column="0" Grid.Row="2" Grid.ColumnSpan="2" >
+                <TextBlock x:Name ="dialm" TextWrapping="Wrap" Text="Я Муалани, проводник из Народа Родников. Если тебе что-то понадобится, подними руку и дай мне знать! А теперь, пожалуйста, убери оружие, закрепи вещи, крепко держи Паймон и, самое главное, забудь о своих проблемах. Я приготовила для вас сёрф-акулку, так что запрыгивайте на неё и постарайтесь не упасть!" Background="#FF487370" Height="152" Width="228" FontFamily="Bookman Old Style" Foreground="White" Margin="0, 110, 0, 0"/>
+                <Image x:Name ="mal" Cursor="Hand" Source="/mualani.jpg" Height="50" Width="208" Margin="0,96,190,174" MouseDown="Imagemualan"/>
+            </Grid>
+
+            <Grid Grid.Column="3" Grid.Row="1" >
+                <Image x:Name ="shil" Cursor="Hand" Source="/shilonen.jpg" Height="50"  Width="208" Margin="210, 30, 0, 0" MouseDown="ImageSh"/>
+                <TextBlock x:Name ="dialsh" TextWrapping="Wrap" Text="Привет, я Шилонен из Детей Эха. Если хочешь, чтобы я выковала для тебя инструменты, просто дай знать. Но сейчас у меня довольно много работы, так что если оставишь заказ сейчас, то придётся подождать." Background="#FF7B5011" Height="89" Width="228" FontFamily="Bookman Old Style" Foreground="White" Margin="-50, 0, 0, 0"/>
+            </Grid>
+        </Grid>
+    </ScrollViewer>
+</Window>

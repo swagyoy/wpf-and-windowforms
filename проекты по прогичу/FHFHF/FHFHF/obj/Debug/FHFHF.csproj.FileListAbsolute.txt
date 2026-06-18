@@ -1,0 +1,10 @@
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\obj\Debug\FHFHF.csproj.AssemblyReference.cache
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\obj\Debug\FHFHF.Form1.resources
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\obj\Debug\FHFHF.Properties.Resources.resources
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\obj\Debug\FHFHF.csproj.GenerateResource.cache
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\obj\Debug\FHFHF.csproj.CoreCompileInputs.cache
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\bin\Debug\FHFHF.exe.config
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\bin\Debug\FHFHF.exe
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\bin\Debug\FHFHF.pdb
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\obj\Debug\FHFHF.exe
+C:\Users\Nout\OneDrive\Рабочий стол\FHFHF\FHFHF\obj\Debug\FHFHF.pdb
